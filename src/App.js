@@ -4,6 +4,7 @@ import NotFoundPage from './pages/client/notFound/NotFound.jsx';
 import PrivateRoute from './components/privateRoute/PrivateRoute.jsx';
 import PersonsPage from './pages/admin/person/Persons.jsx';
 import './App.css';
+import CategoriesPage from './pages/admin/categories/Category.jsx';
 
 function App() {
   return (
@@ -23,7 +24,7 @@ function App() {
         >
           <Route index element={<h1>Home Page</h1>} />
           <Route path="/admin/persons" element={<PersonsPage />} />
-
+           <Route path="/admin/categories" element={<CategoriesPage />} />
         </Route>
       </Routes>
     </div>

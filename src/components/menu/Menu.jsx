@@ -19,7 +19,7 @@ const Menu = () => {
           <Navbar.Brand href="#">E-commerce</Navbar.Brand>
           <Nav>
             <>
-              <Nav.Link onClick={() => navigate('/')}>Categories</Nav.Link>
+              <Nav.Link onClick={() => navigate('/admin/categories')}>Categories</Nav.Link>
               <Nav.Link onClick={() => navigate('/')}>Products</Nav.Link>
               <Nav.Link onClick={() => navigate('/admin/persons')}>Persons</Nav.Link>
               <Nav.Link onClick={() => navigate('/')}>Orders</Nav.Link>
